@@ -1,17 +1,47 @@
-# Vitória Ranieri
-> Data Analyst | Analytics Engineer | Junior Data Scientist
+<div align="center">
+  <h1>Vitória Ranieri</h1>
+  <h3>Data Analyst | Analytics Engineer | Junior Data Scientist</h3>
 
-Trabalho com o propósito de transformar dados brutos em soluções acionáveis e gerar eficiência operacional. Meu foco atual está na construção de pipelines de ETL, modelagem analítica, automações estratégicas e criação de dashboards para tomada de decisão inteligente.
+  <p><i>Trabalho com o propósito de transformar dados brutos em soluções acionáveis e gerar eficiência operacional. Meu foco atual está na construção de pipelines de ETL, modelagem analítica, automações estratégicas e criação de dashboards para tomada de decisão inteligente.</i></p>
 
-### Sobre mim
-- Com experiência recente como **Cientista de Dados Jr. no CESAR**, onde estruturei modelagens de bancos de dados, otimizei queries e desenvolvi dashboards interativos.
-- Graduanda em **Ciência de Dados** (UniFavip).
-- Especialista no desenvolvimento de pipelines de dados robustos (Airflow, DBT, Apache Hop) e em automação avançada utilizando integrações com APIs do Google (Classroom, Sheets, Forms).
-- Experiência no repasse de conhecimento: atuei como professora de Cibersegurança na CESAR School, monitora de Lógica de Programação e mentora em Dados em parceria com a PETROBRAS.
-- Atualmente em busca de novas oportunidades e desafios profissionais na área de Dados.
-- Contato: <a href="https://linkedin.com/in/vitoria-ranieri-b44511203" target="_blank">LinkedIn</a> | vitoria.rbmoura@gmail.com.
+  <!-- Botões simulando um gradiente de tons de azul -->
+  <a href="https://linkedin.com/in/vitoria-ranieri-b44511203" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-00B4D8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:vitoria.rbmoura@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0077B5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/VR4nieri">
+    <img src="https://img.shields.io/badge/GitHub-03045E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+
+  <br><br>
+
+  <!-- Animação de digitação corrigida com um azul vibrante para não quebrar a imagem -->
+  
+</div>
+
+<!-- Linha divisória em gradiente -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 
 <br>
+
+### Sobre mim
+
+> **Experiência Recente:** Atuei como Cientista de Dados Jr. no CESAR, onde estruturei modelagens de bancos de dados, otimizei queries e desenvolvi dashboards interativos.
+>
+> **Formação Acadêmica:** Graduanda em Ciência de Dados (UniFavip).
+>
+> **Especialidades:** Desenvolvimento de pipelines de dados robustos (Airflow, DBT, Apache Hop) e em automação avançada utilizando integrações com APIs do Google (Classroom, Sheets, Forms).
+>
+> **Repasse de Conhecimento:** Atuei como professora de Cibersegurança na CESAR School, monitora de Lógica de Programação e mentora em Dados em parceria com a PETROBRAS.
+>
+> **Momento Atual:** Atualmente em busca de novas oportunidades e desafios profissionais na área de Dados.
+
+<br>
+
+<!-- Linha divisória em gradiente -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 
 ### Stack Tecnológico
 
